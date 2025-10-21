@@ -1,0 +1,11 @@
+# pandas
+# numpy
+# scikit-learn
+# lightgbm
+# joblib
+# scipy
+# requests
+# tqdm
+# pillow
+# torchvision (optional, for image embeddings)
+# torch (optional, for image embeddings)
